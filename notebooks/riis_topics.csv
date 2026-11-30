@@ -1,0 +1,31 @@
+sentence,topic,score
+"A man goes from his first night's sleep on the hard slab of a police station lodging-room to a deck-hand's berth on an out-going steamer, to the recruiting office, to any work that is honest, or he goes ""to the devil or the dives, same thing,"" says my friend, the Sergeant, who knows",work,0.483
+"It sounds like a jeer from the days, happily past, when the ""wickedest man in New York"" lived around the corner a little way and boasted of his title",housing,0.292
+He has just come out successful of a strike that brought the pay of these tenements up to $4.50 per thousand cigars,housing,0.545
+"Led by the sergeant, ours--I went along as a kind of war correspondent--groped its way in single file through the narrow rift between slimy walls to the tenements in the rear",housing,0.704
+"It became a regular hot-bed of thieves and peace-breakers, and made no end of trouble for the police",crime,0.905
+"The ways he finds of ""collecting"" under the cloak of undeserved poverty are numberless, and often reflect credit on the man's ingenuity, if not on the man himself",work,0.522
+"Quite two hundred are added year by year, and the asylums were long since so overcrowded that a great ""farm"" had to be established on Long Island to receive the surplus",work,0.723
+"It is a sorry admission to make, that to bring the rest of the neighborhood up to the level of the saloon would be one way of squelching it; but it is so",work,0.554
+In it the child works unchallenged from the day he is old enough to pull a thread,children,0.739
+"Another Paradise Park will take its place and let in sunlight and air to work such transformation as at the Five Points, around the corner of the next block",work,0.879
+The law needs a much stronger and readier backing of a thoroughly enlightened public sentiment to make it as effective as it might be made,work,0.814
+"When once I asked the agent of a notorious Fourth Ward alley how many people might be living in it I was told: One hundred and forty families, one hundred Irish, thirty-eight Italian, and two that spoke the German tongue",housing,0.496
+"There is no escape from it; no hope for the boy, once its blighting grip is upon him",children,0.384
+"There are not half as many shirtmakers in New York to-day as only a few years ago, and some of the largest firms have closed their city shops",work,0.86
+"GOTHAM COURT, _Frontispiece_ PAGE HELL'S KITCHEN AND SEBASTOPOL, 6 TENEMENT OF 1863, FOR TWELVE FAMILIES ON EACH FLAT, 12 TENEMENT OF THE OLD STYLE",work,0.282
+"Here, undoubtedly, allowance must be made for the constant moving about of those who live on charity, which enables one active beggar to blacklist a dozen houses in the year",charity,0.571
+But with the despotism that deliberately assigns to the defenceless Black the lowest level for the purpose of robbing him there that has nothing to do,crime,0.782
+The rent is ten dollars a month for the room and a miserable little coop of a bedroom where the old folks sleep,housing,0.816
+"When the police do not know the name of an escaped murderer, they guess at Pasquale and send the name out on alarm; in nine cases out of ten it fits",crime,0.605
+Some children in the hallway stopped their play and eyed me attentively while I knocked,children,0.91
+"In their place has come this queer conglomerate mass of heterogeneous elements, ever striving and working like whiskey and water in one glass, and with the like result: final union and a prevailing taint of whiskey",work,0.957
+"Official reports, read in the churches in 1879, characterized the younger criminals as victims of low social conditions of life and unhealthy, overcrowded lodgings, brought up in ""an atmosphere of actual darkness, moral and physical."" This after the saw had been busy in the dark corners ten years",crime,0.371
+"Tenements are still ""good property,"" and the poverty of the poor man his destruction",housing,0.766
+"292, may be justly regarded as the _beau ideal_ of the model tenement for a great city like New York",housing,0.973
+"Homes must be built for the working masses by those who employ their labor; but tenements must cease to be ""good property"" in the old, heartless sense",housing,0.814
+"Of what that means, successive Boards of Aldermen, composed in a measure, if not of a majority, of dive-keepers, have given New York a taste",work,0.668
+"They work no longer than to nine o'clock at night, from daybreak",work,0.913
+"The pen that wrote the ""Song of the Shirt"" is needed to tell of the sad and toil-worn lives of New York's working-women",work,0.856
+"The answer was characteristic of the cosmopolitan character of lower New York, very nearly so of the whole of it, wherever it runs to alleys and courts",work,0.404
+"Miss Collins's experience is of value chiefly as showing what can be accomplished with the worst possible material, by the sort of personal interest in the poor that alone will meet their real needs",work,0.481
